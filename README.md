@@ -1,16 +1,12 @@
-## Hi there 👋
+# Salut, je suis Béni MPALABA MINZE 
 
-<!--
-**beniminze-ux/beniminze-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓Licencié en Informatique
+Institut Supérieur Pédagogique de Kikwit (ISP Kikwit)
+Département d'Informatique et Mathématique, édition 2025-2026
+Spécialité : Analyste et concepteur
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##Ce que je fais 
+Développement logiciel : web, mobile, applications de bureau.
+Bases de données : conception, administration, SQL, big data.
+## Mes projets
+Je publierai ici mes travaux et projets. 
